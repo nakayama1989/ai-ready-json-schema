@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-ready-json-schema"
+version = "0.1.0"
+description = "Generate OpenAI Structured Output compatible JSON Schemas from sample JSON."
+readme = "README.md"
+authors = [{ name = "OpenAI OSS Maintainer" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+ai-ready-schema = "ai_ready_json_schema.cli:main"
